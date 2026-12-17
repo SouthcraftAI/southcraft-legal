@@ -54,7 +54,13 @@ dl.defs dt{font-weight:700;margin-top:14px}
 dl.defs dd{margin:2px 0 0}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:20px 0 40px}
 article[hidden]{display:none}
+.delform{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0;display:grid;gap:12px;max-width:520px}
+.delform label{display:grid;gap:4px;font-weight:600;font-size:.95rem}
+.delform label.chk{display:flex;align-items:center;gap:8px;font-weight:400}
+.delform input[type=email],.delform input[type=text],.delform select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 10px;width:100%}
+.delform button{font:inherit;font-weight:700;color:#fff;background:var(--accent);border:0;border-radius:6px;padding:11px 16px;cursor:pointer;justify-self:start}
 @media print{
+  .delform{display:none}
   header.top{position:static}
   .langs,nav.toc{display:none}
   article[hidden]{display:block !important;page-break-before:always}
@@ -248,17 +254,35 @@ article[hidden]{display:none}
 <p>Las solicitudes pueden dirigirse al Titular a través de los datos de contacto indicados en este documento. Son gratuitas y se responderán dentro de los plazos que establezca la ley aplicable. Cuando la ley lo exija y sea razonablemente posible, el Titular comunicará las rectificaciones o supresiones a los destinatarios a los que se hayan comunicado los Datos.</p>
 
 <h2 id="es-eliminar-cuenta">Eliminar tu cuenta y tus datos</h2>
-<p>Esta sección se aplica a los juegos de MACADE S.R.L. publicados en Google Play por <strong>SOUTHCRAFT VG</strong> que permiten crear una cuenta de usuario, entre ellos <strong>Memo Crack</strong>, <strong>Encaixe</strong>, <strong>Ludo Adventure</strong> y <strong>Trust Financiero</strong>.</p>
+<p>Esta sección se aplica a los juegos de MACADE S.R.L. publicados en Google Play por <strong>SOUTHCRAFT VG</strong> que permiten crear una cuenta de usuario o iniciar sesión con Facebook, entre ellos <strong>Banco Regional Imobiliário</strong>, <strong>A Vida é um Jogo</strong>, <strong>La Vida es un Juego</strong>, <strong>Carrera de Mente Familiar</strong>, <strong>Seqüência</strong>, <strong>Encaixe</strong>, <strong>Batalha Naval</strong>, <strong>4 na Fila</strong>, <strong>4 En Línea</strong>, <strong>Memo Crack</strong>, <strong>Ludo Adventure</strong> y <strong>Trust Financiero</strong>.</p>
 <h3>Cómo pedir la eliminación</h3>
-<ol>
-<li>Escribí a <a href="mailto:support@southcraftai.com?subject=Eliminar%20mi%20cuenta">support@southcraftai.com</a> con el asunto “Eliminar mi cuenta”, en lo posible desde el correo electrónico asociado a tu cuenta.</li>
-<li>Indicá el nombre del juego y tu nombre de usuario.</li>
-<li>Si solo querés eliminar algunos Datos sin eliminar la cuenta, indicá cuáles.</li>
-</ol>
+<p>Completá este formulario. Al tocar “Enviar solicitud” se abre tu aplicación de correo con el pedido ya escrito, dirigido a <a href="mailto:support@southcraftai.com?subject=Eliminar%20mi%20cuenta">support@southcraftai.com</a>; solo tenés que enviarlo.</p>
+<form class="delform" data-subject="Eliminar mi cuenta" data-l-game="Juego" data-l-email="Correo de la cuenta" data-l-user="Nombre de usuario" data-l-fb="Inicié sesión con Facebook" data-l-what="Qué quiero eliminar" data-l-yes="Sí" data-l-no="No">
+<label>Juego
+<select name="game" required>
+<option value="">Elegí un juego…</option>
+<option>Banco Regional Imobiliário</option><option>A Vida é um Jogo</option><option>La Vida es un Juego</option><option>Carrera de Mente Familiar</option><option>Seqüência</option><option>Encaixe</option><option>Batalha Naval</option><option>4 na Fila</option><option>4 En Línea</option><option>Memo Crack</option><option>Ludo Adventure</option><option>Trust Financiero</option><option>Otro</option>
+</select></label>
+<label>Correo electrónico de tu cuenta (o de tu cuenta de Facebook)
+<input type="email" name="email" required autocomplete="email"></label>
+<label>Nombre de usuario en el juego (opcional)
+<input type="text" name="user" autocomplete="off"></label>
+<label class="chk"><input type="checkbox" name="fb"> Inicié sesión con Facebook</label>
+<label>Qué querés eliminar
+<select name="what">
+<option>Mi cuenta y todos mis datos</option>
+<option>Solo algunos datos (los detallo en el correo)</option>
+</select></label>
+<button type="submit">Enviar solicitud</button>
+</form>
+<p>Si el formulario no abre tu correo, escribí directamente a <a href="mailto:support@southcraftai.com?subject=Eliminar%20mi%20cuenta">support@southcraftai.com</a> con el asunto “Eliminar mi cuenta”, en lo posible desde el correo electrónico asociado a tu cuenta, e indicá el nombre del juego, tu nombre de usuario y, si solo querés eliminar algunos Datos sin eliminar la cuenta, cuáles.</p>
 <p>Podemos pedirte información adicional para confirmar que la cuenta es tuya. Confirmaremos la eliminación por correo electrónico dentro de los 30 días de recibida la solicitud.</p>
+<h3>Si iniciaste sesión con Facebook</h3>
+<p>Al iniciar sesión con Facebook guardamos en nuestro servidor de cuentas tu identificador de usuario de Facebook para el juego, tu nombre público, tu correo electrónico y el enlace a tu foto de perfil. Todo eso se elimina junto con la cuenta al hacer el pedido de arriba.</p>
+<p>Además podés quitarle al juego el acceso a tu cuenta desde Facebook: <strong>Configuración y privacidad → Configuración → Apps y sitios web</strong>, elegí el juego y tocá <strong>Eliminar</strong>. Esto corta el acceso, pero no borra lo que ya está guardado en nuestro servidor: para eso hacé el pedido de arriba.</p>
 <h3>Qué Datos se eliminan y cuáles se conservan</h3>
 <ul>
-<li><strong>Se eliminan:</strong> el nombre de usuario, la contraseña, el correo electrónico, el progreso y las estadísticas de juego asociadas a la cuenta.</li>
+<li><strong>Se eliminan:</strong> el nombre de usuario, la contraseña, el correo electrónico, los datos recibidos de Facebook (identificador, nombre y enlace a la foto de perfil), el progreso y las estadísticas de juego asociadas a la cuenta.</li>
 <li><strong>Se conservan:</strong> solo los Datos que debamos guardar por obligación legal, durante el plazo que fije la ley, y estadísticas agregadas o anonimizadas que no permiten identificarte.</li>
 <li>Los registros de compras dentro de la aplicación los conserva Google Play según sus propias políticas.</li>
 </ul>
@@ -323,7 +347,7 @@ article[hidden]{display:none}
 <dt>Rastreador</dt>
 <dd>Cualquier tecnología (por ejemplo, identificadores únicos, identificadores de publicidad o SDK de terceros) que permite rastrear a los Usuarios, por ejemplo, accediendo a información o almacenándola en el dispositivo.</dd>
 </dl>
-<p class="meta">Última actualización: 22 de octubre de 2026</p>
+<p class="meta">Última actualización: 17 de diciembre de 2026</p>
 
 <h1 id="es-terminos" class="part">Términos y Condiciones de Uso</h1>
 <p>Los presentes Términos y Condiciones (los “Términos”) regulan la descarga, instalación y uso de los juegos y aplicaciones publicados por MACADE S.R.L. (“MACADE”, el “Titular” o “nosotros”), en adelante “esta Aplicación”. Al descargar, instalar o utilizar esta Aplicación, el Usuario acepta estos Términos y la Política de Privacidad. Si no está de acuerdo, debe abstenerse de utilizarla.</p>
@@ -570,17 +594,35 @@ article[hidden]{display:none}
 <p>As solicitações podem ser encaminhadas ao Proprietário por meio dos dados de contato indicados neste documento. São gratuitas e serão respondidas dentro dos prazos estabelecidos pela lei aplicável. Quando a lei exigir e for razoavelmente possível, o Proprietário comunicará as retificações ou eliminações aos destinatários a quem os Dados tenham sido comunicados.</p>
 
 <h2 id="pt-excluir-conta">Excluir sua conta e seus dados</h2>
-<p>Esta seção se aplica aos jogos da MACADE S.R.L. publicados no Google Play por <strong>SOUTHCRAFT VG</strong> que permitem criar uma conta de usuário, entre eles <strong>Memo Crack</strong>, <strong>Encaixe</strong>, <strong>Ludo Adventure</strong> e <strong>Trust Financiero</strong>.</p>
+<p>Esta seção se aplica aos jogos da MACADE S.R.L. publicados no Google Play por <strong>SOUTHCRAFT VG</strong> que permitem criar uma conta de usuário ou entrar com o Facebook, entre eles <strong>Banco Regional Imobiliário</strong>, <strong>A Vida é um Jogo</strong>, <strong>La Vida es un Juego</strong>, <strong>Carrera de Mente Familiar</strong>, <strong>Seqüência</strong>, <strong>Encaixe</strong>, <strong>Batalha Naval</strong>, <strong>4 na Fila</strong>, <strong>4 En Línea</strong>, <strong>Memo Crack</strong>, <strong>Ludo Adventure</strong> e <strong>Trust Financiero</strong>.</p>
 <h3>Como solicitar a exclusão</h3>
-<ol>
-<li>Escreva para <a href="mailto:support@southcraftai.com?subject=Excluir%20minha%20conta">support@southcraftai.com</a> com o assunto “Excluir minha conta”, de preferência a partir do e-mail associado à sua conta.</li>
-<li>Informe o nome do jogo e o seu nome de usuário.</li>
-<li>Se quiser excluir apenas alguns Dados sem excluir a conta, informe quais.</li>
-</ol>
+<p>Preencha este formulário. Ao tocar em “Enviar solicitação”, seu aplicativo de e-mail abre com o pedido já escrito, endereçado a <a href="mailto:support@southcraftai.com?subject=Excluir%20minha%20conta">support@southcraftai.com</a>; basta enviar.</p>
+<form class="delform" data-subject="Excluir minha conta" data-l-game="Jogo" data-l-email="E-mail da conta" data-l-user="Nome de usuário" data-l-fb="Entrei com o Facebook" data-l-what="O que quero excluir" data-l-yes="Sim" data-l-no="Não">
+<label>Jogo
+<select name="game" required>
+<option value="">Escolha um jogo…</option>
+<option>Banco Regional Imobiliário</option><option>A Vida é um Jogo</option><option>La Vida es un Juego</option><option>Carrera de Mente Familiar</option><option>Seqüência</option><option>Encaixe</option><option>Batalha Naval</option><option>4 na Fila</option><option>4 En Línea</option><option>Memo Crack</option><option>Ludo Adventure</option><option>Trust Financiero</option><option>Outro</option>
+</select></label>
+<label>E-mail da sua conta (ou da sua conta do Facebook)
+<input type="email" name="email" required autocomplete="email"></label>
+<label>Nome de usuário no jogo (opcional)
+<input type="text" name="user" autocomplete="off"></label>
+<label class="chk"><input type="checkbox" name="fb"> Entrei com o Facebook</label>
+<label>O que você quer excluir
+<select name="what">
+<option>Minha conta e todos os meus dados</option>
+<option>Apenas alguns dados (detalho no e-mail)</option>
+</select></label>
+<button type="submit">Enviar solicitação</button>
+</form>
+<p>Se o formulário não abrir seu e-mail, escreva diretamente para <a href="mailto:support@southcraftai.com?subject=Excluir%20minha%20conta">support@southcraftai.com</a> com o assunto “Excluir minha conta”, de preferência a partir do e-mail associado à sua conta, e informe o nome do jogo, o seu nome de usuário e, se quiser excluir apenas alguns Dados sem excluir a conta, quais.</p>
 <p>Podemos solicitar informações adicionais para confirmar que a conta é sua. Confirmaremos a exclusão por e-mail em até 30 dias após o recebimento da solicitação.</p>
+<h3>Se você entrou com o Facebook</h3>
+<p>Ao entrar com o Facebook, guardamos em nosso servidor de contas o seu identificador de usuário do Facebook para o jogo, seu nome público, seu e-mail e o link da sua foto de perfil. Tudo isso é excluído junto com a conta ao fazer o pedido acima.</p>
+<p>Você também pode remover o acesso do jogo à sua conta no Facebook: <strong>Configurações e privacidade → Configurações → Aplicativos e sites</strong>, escolha o jogo e toque em <strong>Remover</strong>. Isso encerra o acesso, mas não apaga o que já está guardado em nosso servidor: para isso, faça o pedido acima.</p>
 <h3>Quais Dados são excluídos e quais são mantidos</h3>
 <ul>
-<li><strong>São excluídos:</strong> o nome de usuário, a senha, o e-mail, o progresso e as estatísticas de jogo associadas à conta.</li>
+<li><strong>São excluídos:</strong> o nome de usuário, a senha, o e-mail, os dados recebidos do Facebook (identificador, nome e link da foto de perfil), o progresso e as estatísticas de jogo associadas à conta.</li>
 <li><strong>São mantidos:</strong> apenas os Dados que devamos guardar por obrigação legal, pelo prazo fixado em lei, e estatísticas agregadas ou anonimizadas que não permitem identificá-lo.</li>
 <li>Os registros de compras no aplicativo são mantidos pelo Google Play de acordo com as suas próprias políticas.</li>
 </ul>
@@ -645,7 +687,7 @@ article[hidden]{display:none}
 <dt>Rastreador</dt>
 <dd>Qualquer tecnologia (por exemplo, identificadores únicos, identificadores de publicidade ou SDKs de terceiros) que permita rastrear os Usuários, por exemplo, acessando ou armazenando informações no dispositivo.</dd>
 </dl>
-<p class="meta">Última atualização: 22 de outubro de 2026</p>
+<p class="meta">Última atualização: 17 de dezembro de 2026</p>
 
 <h1 id="pt-termos" class="part">Termos e Condições de Uso</h1>
 <p>Estes Termos e Condições (os “Termos”) regulam o download, a instalação e o uso dos jogos e aplicativos publicados pela MACADE S.R.L. (“MACADE”, o “Proprietário” ou “nós”), doravante “este Aplicativo”. Ao baixar, instalar ou utilizar este Aplicativo, o Usuário aceita estes Termos e a Política de Privacidade. Se não concordar, não deverá utilizá-lo.</p>
@@ -753,6 +795,22 @@ article[hidden]{display:none}
   setLang(initial, false);
   var h = location.hash.slice(1);
   if (h && h.length > 3) { var el = document.getElementById(h); if (el) el.scrollIntoView(); }
+})();
+(function(){
+  document.querySelectorAll('form.delform').forEach(function(f){
+    f.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var d = f.dataset, e = f.elements;
+      var body = [
+        d.lGame + ': ' + e.game.value,
+        d.lEmail + ': ' + e.email.value,
+        d.lUser + ': ' + (e.user.value || '-'),
+        d.lFb + ': ' + (e.fb.checked ? d.lYes : d.lNo),
+        d.lWhat + ': ' + e.what.value
+      ].join('\n');
+      location.href = 'mailto:support@southcraftai.com?subject=' + encodeURIComponent(d.subject + ' - ' + e.game.value) + '&body=' + encodeURIComponent(body);
+    });
+  });
 })();
 </script>
 </body>
